@@ -74,7 +74,7 @@ Git · GitHub · Vercel · Netlify · Cloudflare · Google Cloud · Resend · Ra
 - AI Product Development
 - Advanced Backend Development
 - System Design
-- Computer Vision
+- Machine Learning
 - Spanish 🇪🇸
 
 ---
