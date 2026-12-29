@@ -1,6 +1,6 @@
 # Hi, I'm Bishal Nath 👋
 
-### Building Real AI Products | Next.js · React · Python · FastAPI | Shipped HeyVN AI (GenAI SaaS) | Open to Internships
+### Building Real AI Products | Next.js · React · Python · FastAPI | Shipped HeyVN AI (GenAI SaaS)
 
 I build AI-powered applications and full-stack web products focused on solving practical problems through software.
 
